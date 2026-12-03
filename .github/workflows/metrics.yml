@@ -1,0 +1,31 @@
+name: metrics
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"   # twice a day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/metrics.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          # a fine-grained or classic token with NO extra scopes (public data only),
+          # saved as a repo secret called METRICS_TOKEN
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ativybrooks
+          filename: metrics.svg
+          template: classic
+          base: header, activity, community, repositories
+          config_timezone: Europe/Rome
+          config_display: large
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 6
