@@ -8,20 +8,19 @@
 
 ### about me
 
-> voice actor by day, solo dev by night
+> independent software developer
 
-- **voice actor**: i record and sell audio work
-- **solo dev**: i make small tools in rust and c#
-- **3d**: learning blender, trying to get good at anime girls and props
-- **no uploads**: nothing i make sends your files anywhere, it all runs on your pc
+- i make small tools in rust and c#, they all run on your pc and never upload your files
+- i'm also a voice actor, i record and sell audio work
+- learning blender, trying to get good at anime girls and props
 
 <br />
 
 ### currently working on
 
-- **ivred v2.1**: making the ui nicer
-- **ivred v2.2**: getting it better at catching stuff in scans and tiny text
-- **blender**: still learning, slowly getting there
+- ivred v2.1, making the ui nicer
+- ivred v2.2, so it catches more stuff in scans and tiny text
+- still learning blender, slowly getting there
 
 <br />
 
@@ -33,7 +32,7 @@
 
 #### [ivred](https://github.com/ativybrooks/ivred)
 
-redaction app for windows. drop in a screenshot, pdf or text file and it finds the sensitive stuff and blacks it out. works offline, nothing gets uploaded.
+redaction app for windows. drop in a screenshot, pdf or text file and it finds the sensitive stuff and blacks it out.
 
 <p>
   <a href="https://github.com/ativybrooks/ivred/releases/latest"><img src="https://img.shields.io/github/v/release/ativybrooks/ivred?style=flat-square&color=a594db&labelColor=2b2838&label=latest" alt="latest release" /></a>
@@ -42,7 +41,7 @@ redaction app for windows. drop in a screenshot, pdf or text file and it finds t
   <img src="https://img.shields.io/github/last-commit/ativybrooks/ivred?style=flat-square&color=c9c2e6&labelColor=2b2838&label=updated" alt="last commit" />
 </p>
 
-<sub>png · jpg · webp · bmp · pdf · txt · md · csv · json · log &nbsp;—&nbsp; <a href="https://github.com/ativybrooks/ivred#readme">docs</a> · <a href="https://github.com/ativybrooks/ivred/releases/latest">download</a></sub>
+<sub>png · jpg · webp · bmp · pdf · txt · md · csv · json · log<br /><a href="https://github.com/ativybrooks/ivred#readme">docs</a> · <a href="https://github.com/ativybrooks/ivred/releases/latest">download</a></sub>
 
 </td>
 </tr>
