@@ -12,15 +12,14 @@
 
 - i make small tools in rust and c#, they all run on your pc and never upload your files
 - i'm also a voice actor, i record and sell audio work
-- learning blender, trying to get good at anime girls and props
+- learning 3d modelling in blender on the side
 
 <br />
 
 ### currently working on
 
-- ivred v2.1, making the ui nicer
-- ivred v2.2, so it catches more stuff in scans and tiny text
-- still learning blender, slowly getting there
+- ivred v2.1, a cleaner ui
+- ivred v2.2, better detection on scans and small text
 
 <br />
 
