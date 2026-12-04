@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=1400&color=A594DB&center=true&vCenter=true&width=600&lines=hi%2C+i'm+ivy;voice+actor+%C2%B7+solo+dev;rust+%C2%B7+c%23+%C2%B7+offline-first;software+that+respects+your+privacy" alt="hi, i'm ivy" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=1400&color=A594DB&center=true&vCenter=true&width=600&lines=hi%2C+i'm+ivy;voice+actor+%C2%B7+solo+dev;i+make+stuff+in+rust+and+c%23" alt="hi, i'm ivy" />
 
 </div>
 
@@ -11,17 +11,17 @@
 > voice actor by day, solo dev by night
 
 - **voice actor**: i record and sell audio work
-- **solo dev**: i build small, fast, offline-first tools in rust and c#
-- **3d**: learning blender, working towards anime characters and realistic props
-- **privacy first**: nothing i make uploads your files. it all runs on your own machine
+- **solo dev**: i make small tools in rust and c#
+- **3d**: learning blender, trying to get good at anime girls and props
+- **no uploads**: nothing i make sends your files anywhere, it all runs on your pc
 
 <br />
 
 ### currently working on
 
-- **ivred v2.1**: ui polish
-- **ivred v2.2**: better detection on scans and small text
-- **blender**: improving my 3d modelling workflow
+- **ivred v2.1**: making the ui nicer
+- **ivred v2.2**: getting it better at catching stuff in scans and tiny text
+- **blender**: still learning, slowly getting there
 
 <br />
 
@@ -33,7 +33,7 @@
 
 #### [ivred](https://github.com/ativybrooks/ivred)
 
-offline-first redaction app for windows. it finds sensitive info in screenshots, pdfs and text files, burns black boxes over it, and never uploads a thing.
+redaction app for windows. drop in a screenshot, pdf or text file and it finds the sensitive stuff and blacks it out. works offline, nothing gets uploaded.
 
 <p>
   <a href="https://github.com/ativybrooks/ivred/releases/latest"><img src="https://img.shields.io/github/v/release/ativybrooks/ivred?style=flat-square&color=a594db&labelColor=2b2838&label=latest" alt="latest release" /></a>
@@ -78,4 +78,4 @@ offline-first redaction app for windows. it finds sensitive info in screenshots,
 
 ### contact
 
-open to collaboration on interesting projects, especially privacy-focused or offline-first ones. find me here on github, [@ativybrooks](https://github.com/ativybrooks).
+wanna make something together? hit me up here on github, [@ativybrooks](https://github.com/ativybrooks)
