@@ -23,7 +23,7 @@ jobs:
           user: ativybrooks
           filename: metrics.svg
           template: classic
-          base: header, activity, community, repositories
+          base: header, repositories
           config_timezone: Europe/Rome
           config_display: large
           plugin_languages: yes
